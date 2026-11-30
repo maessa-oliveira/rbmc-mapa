@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-11-29T17:57:05+00:00",
+ "atualizado_em": "2026-11-30T22:42:00+00:00",
  "fonte": "IBGE — Rede Brasileira de Monitoramento Contínuo dos Sistemas GNSS (RBMC)",
  "dias_consultados": [
+  "2026-11-29",
   "2026-11-28",
   "2026-11-27",
   "2026-11-26",
   "2026-11-25",
   "2026-11-24",
-  "2026-11-23",
-  "2026-11-22"
+  "2026-11-23"
  ],
  "estacoes": [
   {
@@ -24,7 +24,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "ALAR",
    "log": "alar00bra_20170925.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Maceio",
@@ -189,7 +189,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "AMTE",
    "log": "amte00bra_20230531.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Tabatinga - Ifam",
@@ -294,7 +294,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BABJ",
    "log": "babj00bra_20230531.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Barreiras",
@@ -399,7 +399,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "BATF",
    "log": "batf00bra_20210429.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Vitória Da Conquista",
@@ -1389,7 +1389,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "MSPM",
    "log": "mspm00bra_20190225.log",
-   "dias_com_dados": 5
+   "dias_com_dados": 4
   },
   {
    "nome": "Ponta Pora",
@@ -1509,7 +1509,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MTJI",
    "log": "mtji00bra_20230602.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Pontes E Lacerda",
@@ -1524,7 +1524,7 @@
    "antena": "LEIAR10 NONE",
    "id": "MTLA",
    "log": "mtla00bra_20231027.log",
-   "dias_com_dados": 5
+   "dias_com_dados": 6
   },
   {
    "nome": "Primavera Do Leste",
@@ -1914,7 +1914,7 @@
    "antena": "TRM41249.00 NONE",
    "id": "PICR",
    "log": "picr00bra_20141105.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 0
   },
   {
    "nome": "Floriano",
@@ -1929,7 +1929,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "PIFL",
    "log": "pifl00bra_20241122.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Sã£O Raimundo Nonato",
@@ -2934,7 +2934,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "TOPL",
    "log": "topl00bra_20230809.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 4
   },
   {
    "nome": "Ubatuba_Maregrafo",
@@ -3069,7 +3069,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYRB",
    "log": "uyrb00ury_20230201.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Uyri",
@@ -3084,7 +3084,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYRI",
    "log": "uyri00ury_20191112.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Varginha",
@@ -3121,6 +3121,7 @@
   "ALMC",
   "MGGV",
   "MGJA",
+  "MGT1",
   "PECA",
   "RJFB",
   "ROCO",
