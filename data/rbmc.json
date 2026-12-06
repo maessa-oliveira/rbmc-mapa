@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-05T18:05:45+00:00",
+ "atualizado_em": "2026-12-06T17:57:38+00:00",
  "fonte": "IBGE — Rede Brasileira de Monitoramento Contínuo dos Sistemas GNSS (RBMC)",
  "dias_consultados": [
+  "2026-12-05",
   "2026-12-04",
   "2026-12-03",
   "2026-12-02",
   "2026-12-01",
   "2026-11-30",
-  "2026-11-29",
-  "2026-11-28"
+  "2026-11-29"
  ],
  "estacoes": [
   {
@@ -69,7 +69,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "AMCO",
    "log": "amco00bra_20230929.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Coari - Ibge",
@@ -369,7 +369,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "BAIT",
    "log": "bait00bra_20211122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Paulo Afonso",
@@ -414,7 +414,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "BAVC",
    "log": "bavc00bra_20241219.log",
-   "dias_com_dados": 5
+   "dias_com_dados": 4
   },
   {
    "nome": "BelãM",
@@ -459,7 +459,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BOAV",
    "log": "boav00bra_20230608.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Bom Jesus Da Lapa",
@@ -879,7 +879,7 @@
    "antena": "TRM159900.00 NONE",
    "id": "ITAI",
    "log": "itai00bra_20221215.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 5
   },
   {
    "nome": "Itacoatiara",
@@ -939,7 +939,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "MABB",
    "log": "mabb00bra_20241122.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Balsas",
@@ -1509,7 +1509,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MTJI",
    "log": "mtji00bra_20230602.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 0
   },
   {
    "nome": "Pontes E Lacerda",
@@ -1719,7 +1719,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "PAAR",
    "log": "paar00bra_20240717.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 2
   },
   {
    "nome": "Altamira",
@@ -2184,7 +2184,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RJRE",
    "log": "rjre00bra_20231130.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 2
   },
   {
    "nome": "Laboratório Gravimetria Onrj - Vassouras",
@@ -2319,7 +2319,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "ROSA",
    "log": "rosa00bra_20230519.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Vilhena",
@@ -2934,7 +2934,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "TOPL",
    "log": "topl00bra_20230809.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Ubatuba_Maregrafo",
@@ -3054,7 +3054,7 @@
    "antena": "TPSCR.G5 TPSH",
    "id": "UYBU",
    "log": "uybu00ury_20210601.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 4
   },
   {
    "nome": "Uyrb",
