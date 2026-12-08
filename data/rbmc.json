@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-07T22:59:01+00:00",
+ "atualizado_em": "2026-12-08T21:27:20+00:00",
  "fonte": "IBGE — Rede Brasileira de Monitoramento Contínuo dos Sistemas GNSS (RBMC)",
  "dias_consultados": [
+  "2026-12-07",
   "2026-12-06",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
   "2026-12-02",
-  "2026-12-01",
-  "2026-11-30"
+  "2026-12-01"
  ],
  "estacoes": [
   {
@@ -294,7 +294,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BABJ",
    "log": "babj00bra_20230531.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Barreiras",
@@ -309,7 +309,7 @@
    "antena": "LEIAR10 NONE",
    "id": "BABR",
    "log": "babr00bra_20240802.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Irece",
@@ -369,7 +369,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "BAIT",
    "log": "bait00bra_20211122.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Paulo Afonso",
@@ -459,7 +459,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BOAV",
    "log": "boav00bra_20230608.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Bom Jesus Da Lapa",
@@ -534,7 +534,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "CEFE",
    "log": "cefe00bra_20230531.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 5
   },
   {
    "nome": "Fortaleza - Porto",
@@ -879,7 +879,7 @@
    "antena": "TRM159900.00 NONE",
    "id": "ITAI",
    "log": "itai00bra_20221215.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Itacoatiara",
@@ -939,7 +939,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "MABB",
    "log": "mabb00bra_20241122.log",
-   "dias_com_dados": 5
+   "dias_com_dados": 4
   },
   {
    "nome": "Balsas",
@@ -1119,7 +1119,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGMT",
    "log": "mgmt00bra_20220223.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 5
   },
   {
    "nome": "Rio Paranaíba",
@@ -1164,7 +1164,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGUB",
    "log": "mgub00bra_20230531.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Varginha_Cemig",
@@ -1524,7 +1524,7 @@
    "antena": "LEIAR10 NONE",
    "id": "MTLA",
    "log": "mtla00bra_20231027.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 5
   },
   {
    "nome": "Primavera Do Leste",
@@ -1719,7 +1719,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "PAAR",
    "log": "paar00bra_20240717.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 4
   },
   {
    "nome": "Altamira",
@@ -2184,7 +2184,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RJRE",
    "log": "rjre00bra_20231130.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 4
   },
   {
    "nome": "Laboratório Gravimetria Onrj - Vassouras",
@@ -2634,7 +2634,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "SJSP",
    "log": "sjsp00bra_20230707.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 5
   },
   {
    "nome": "Santa Maria",
@@ -2844,7 +2844,7 @@
    "antena": "LEIAR10 NONE",
    "id": "SPS1",
    "log": "sps100bra_20210628.log",
-   "dias_com_dados": 7
+   "dias_com_dados": 6
   },
   {
    "nome": "Sorocaba",
@@ -2934,7 +2934,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "TOPL",
    "log": "topl00bra_20230809.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Ubatuba_Maregrafo",
@@ -3039,7 +3039,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYAR",
    "log": "uyar00ury_20191112.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 7
   },
   {
    "nome": "Uybu",
@@ -3054,7 +3054,7 @@
    "antena": "TPSCR.G5 TPSH",
    "id": "UYBU",
    "log": "uybu00ury_20210601.log",
-   "dias_com_dados": 6
+   "dias_com_dados": 7
   },
   {
    "nome": "Uyrb",
