@@ -1,11 +1,10 @@
 {
- "atualizado_em": "2026-12-11T02:42:36+00:00",
+ "atualizado_em": "2026-12-12T02:36:06+00:00",
  "fonte": "IBGE — Rede Brasileira de Monitoramento Contínuo dos Sistemas GNSS (RBMC)",
  "dias_consultados": [
   "2026-12-07",
   "2026-12-06",
-  "2026-12-05",
-  "2026-12-04"
+  "2026-12-05"
  ],
  "estacoes": [
   {
@@ -21,7 +20,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "ALAR",
    "log": "alar00bra_20170925.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Maceio",
@@ -66,7 +65,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "AMCO",
    "log": "amco00bra_20230929.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Coari - Ibge",
@@ -156,7 +155,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "AMPT",
    "log": "ampt00bra_20240902.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Tabatinga",
@@ -216,7 +215,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "AMUA",
    "log": "amua00bra_20241122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Laranjal Do Jari",
@@ -246,7 +245,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "APMA",
    "log": "apma00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Santana - Docas",
@@ -261,7 +260,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "APS1",
    "log": "aps100bra_20240802.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Santana",
@@ -291,7 +290,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BABJ",
    "log": "babj00bra_20230531.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Barreiras",
@@ -306,7 +305,7 @@
    "antena": "LEIAR10 NONE",
    "id": "BABR",
    "log": "babr00bra_20240802.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Irece",
@@ -321,7 +320,7 @@
    "antena": "LEIAR10 NONE",
    "id": "BAIC",
    "log": "baic00bra_20240802.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ilheus",
@@ -336,7 +335,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "BAIL",
    "log": "bail00bra_20210512.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Irece",
@@ -381,7 +380,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "BAPA",
    "log": "bapa00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Teixeira De Freitas",
@@ -396,7 +395,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "BATF",
    "log": "batf00bra_20210429.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Vitória Da Conquista",
@@ -441,7 +440,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "BEPA",
    "log": "bepa00bra_20230714.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Boa Vista",
@@ -486,7 +485,7 @@
    "antena": "LEIAR10 NONE",
    "id": "BRAZ",
    "log": "braz00bra_20240515.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Fortaleza 2005",
@@ -516,7 +515,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "CEEU",
    "log": "ceeu00bra_20221128.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Vitoria",
@@ -531,7 +530,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "CEFE",
    "log": "cefe00bra_20230531.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Fortaleza - Porto",
@@ -561,7 +560,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "CESB",
    "log": "cesb00bra_20210616.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cachoeira Paulista",
@@ -576,7 +575,7 @@
    "antena": "TPSCR.G3 NONE",
    "id": "CHPI",
    "log": "chpi00bra_20230301.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Coari - Uea",
@@ -606,7 +605,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "CORU",
    "log": "coru00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Crato",
@@ -621,7 +620,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "CRAT",
    "log": "crat00bra_20210429.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cruzeiro Do Sul",
@@ -651,7 +650,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "CUIB",
    "log": "cuib00bra_20231106.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Sao Paulo - Usp Leste",
@@ -666,7 +665,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "EACH",
    "log": "each00bra_20180510.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Escola De Engenharia De São Carlos",
@@ -681,7 +680,7 @@
    "antena": "TRM159900.00 NONE",
    "id": "EESC",
    "log": "eesc00bra_20230710.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Nova Venecia",
@@ -696,7 +695,7 @@
    "antena": "LEIAR10 NONE",
    "id": "ESNV",
    "log": "esnv00bra_20230928.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Fortaleza",
@@ -726,7 +725,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "GOGY",
    "log": "gogy00bra_20240924.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Jataí",
@@ -741,7 +740,7 @@
    "antena": "LEIAR10 NONE",
    "id": "GOJA",
    "log": "goja00bra_20230901.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Uruaçu",
@@ -756,7 +755,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "GOUR",
    "log": "gour00bra_20241122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Guaira",
@@ -771,7 +770,7 @@
    "antena": "TRM159900.00 NONE",
    "id": "GUAI",
    "log": "guai00bra_20230316.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Governador Valadares-Cemig",
@@ -816,7 +815,7 @@
    "antena": "TRM159900.00 NONE",
    "id": "IFSC",
    "log": "ifsc00bra_20211229.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ilha Solteira",
@@ -831,7 +830,7 @@
    "antena": "LEIAR10 NONE",
    "id": "ILHA",
    "log": "ilha00bra_20230901.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Imbituba",
@@ -861,7 +860,7 @@
    "antena": "LEIAR10 NONE",
    "id": "IMPZ",
    "log": "impz00bra_20240725.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Foz Do Iguaçu - Itaipu",
@@ -921,7 +920,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MABA",
    "log": "maba00bra_20231006.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Bacabal",
@@ -936,7 +935,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "MABB",
    "log": "mabb00bra_20241122.log",
-   "dias_com_dados": 1
+   "dias_com_dados": 0
   },
   {
    "nome": "Balsas",
@@ -1026,7 +1025,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGBH",
    "log": "mgbh00bra_20231006.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Inconfidentes",
@@ -1041,7 +1040,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGIN",
    "log": "mgin00bra_20220525.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Juiz De Fora",
@@ -1056,7 +1055,7 @@
    "antena": "LEIAR10 NONE",
    "id": "MGJF",
    "log": "mgjf00bra_20230901.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Belo Horizonte-Fjp",
@@ -1086,7 +1085,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGLA",
    "log": "mgla00bra_20220531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Montes Claros Codevasf",
@@ -1116,7 +1115,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGMT",
    "log": "mgmt00bra_20220223.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Rio Paranaíba",
@@ -1131,7 +1130,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "MGRP",
    "log": "mgrp00bra_20210616.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Teofilo Otoni",
@@ -1161,7 +1160,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MGUB",
    "log": "mgub00bra_20230531.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Varginha_Cemig",
@@ -1296,7 +1295,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MSDR",
    "log": "msdr00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Campo Grande",
@@ -1311,7 +1310,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MSGR",
    "log": "msgr00bra_20230627.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Jardim",
@@ -1386,7 +1385,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "MSPM",
    "log": "mspm00bra_20190225.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Ponta Pora",
@@ -1431,7 +1430,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MTCA",
    "log": "mtca00bra_20240920.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Canarana",
@@ -1476,7 +1475,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "MTGA",
    "log": "mtga00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Itiquira",
@@ -1521,7 +1520,7 @@
    "antena": "LEIAR10 NONE",
    "id": "MTLA",
    "log": "mtla00bra_20231027.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Primavera Do Leste",
@@ -1536,7 +1535,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "MTLE",
    "log": "mtle00bra_20220711.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Nova Mutum",
@@ -1611,7 +1610,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "MTSR",
    "log": "mtsr00bra_20241122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Vila Bela Da Santíssima Trindade",
@@ -1641,7 +1640,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "NAUS",
    "log": "naus00bra_20240521.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cananeia",
@@ -1656,7 +1655,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "NEIA",
    "log": "neia00bra_20211125.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Obera",
@@ -1686,7 +1685,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "ONRJ",
    "log": "onrj00bra_20190430.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ourinhos",
@@ -1716,7 +1715,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "PAAR",
    "log": "paar00bra_20240717.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Altamira",
@@ -1791,7 +1790,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "PASM",
    "log": "pasm00bra_20221128.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Santarém",
@@ -1821,7 +1820,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "PBCG",
    "log": "pbcg00bra_20240510.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Joao Pessoa",
@@ -1836,7 +1835,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "PBJP",
    "log": "pbjp00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Patos",
@@ -1851,7 +1850,7 @@
    "antena": "LEIAR10 NONE",
    "id": "PBPT",
    "log": "pbpt00bra_20231127.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Afogados Da Ingazeira",
@@ -1866,7 +1865,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "PEAF",
    "log": "peaf00bra_20180507.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Petrolina",
@@ -1881,7 +1880,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "PEPE",
    "log": "pepe00bra_20220325.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Recife - Ifpe",
@@ -1896,7 +1895,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "PERC",
    "log": "perc00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Corrente",
@@ -1911,7 +1910,7 @@
    "antena": "TRM41249.00 NONE",
    "id": "PICR",
    "log": "picr00bra_20141105.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Floriano",
@@ -1941,7 +1940,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "PISR",
    "log": "pisr00bra_20210512.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Teresina",
@@ -1971,7 +1970,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "POAL",
    "log": "poal00bra_20230608.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Politecnica Usp",
@@ -1986,7 +1985,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "POLI",
    "log": "poli00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Porto Velho",
@@ -2001,7 +2000,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "POVE",
    "log": "pove00bra_20230608.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Presidente Prudente",
@@ -2016,7 +2015,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "PPTE",
    "log": "ppte00bra_20241122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cascavel",
@@ -2031,7 +2030,7 @@
    "antena": "LEIAR10 NONE",
    "id": "PRCL",
    "log": "prcl00bra_20230920.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cascavel",
@@ -2061,7 +2060,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "PRGU",
    "log": "prgu00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Maringã¡",
@@ -2076,7 +2075,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "PRMA",
    "log": "prma00bra_20230525.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Umuarama",
@@ -2151,7 +2150,7 @@
    "antena": "LEIAR10 NONE",
    "id": "RJCG",
    "log": "rjcg00bra_20230815.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Niteroi-Uff",
@@ -2166,7 +2165,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "RJNI",
    "log": "rjni00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Resende",
@@ -2181,7 +2180,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RJRE",
    "log": "rjre00bra_20231130.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Laboratório Gravimetria Onrj - Vassouras",
@@ -2196,7 +2195,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "RJVA",
    "log": "rjva00bra_20191014.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Mossoro",
@@ -2226,7 +2225,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "RNNA",
    "log": "rnna00bra_20221128.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Pau Dos Ferros",
@@ -2241,7 +2240,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RNPF",
    "log": "rnpf00bra_20220909.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Colorado Dâ´Oeste",
@@ -2286,7 +2285,7 @@
    "antena": "LEIAR10 NONE",
    "id": "ROGU",
    "log": "rogu00bra_20230920.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ji-Paraná",
@@ -2301,7 +2300,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "ROJI",
    "log": "roji00bra_20221128.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Rosana",
@@ -2316,7 +2315,7 @@
    "antena": "TWIVC6050 SCIS",
    "id": "ROSA",
    "log": "rosa00bra_20230519.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Vilhena",
@@ -2346,7 +2345,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RSAL",
    "log": "rsal00bra_20210616.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Cerro Largo",
@@ -2361,7 +2360,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "RSCL",
    "log": "rscl00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Pelotas",
@@ -2376,7 +2375,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "RSPE",
    "log": "rspe00bra_20220913.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Passo Fundo",
@@ -2391,7 +2390,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "RSPF",
    "log": "rspf00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Sao Leopoldo",
@@ -2406,7 +2405,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "RSSL",
    "log": "rssl00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "São Gabriel Da Cachoeira",
@@ -2421,7 +2420,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "SAGA",
    "log": "saga00bra_20230922.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Sao Luis",
@@ -2436,7 +2435,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SALU",
    "log": "salu00bra_20230608.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Salvador",
@@ -2481,7 +2480,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "SCAQ",
    "log": "scaq00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Blumenau",
@@ -2496,7 +2495,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "SCBL",
    "log": "scbl00bra_20230922.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ifsc- Caçador",
@@ -2511,7 +2510,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "SCCA",
    "log": "scca00bra_20230531.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Chapecó",
@@ -2526,7 +2525,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SCCH",
    "log": "scch00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Criciuma",
@@ -2541,7 +2540,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SCCR",
    "log": "sccr00bra_20220915.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Florianopolis",
@@ -2556,7 +2555,7 @@
    "antena": "LEIAR10 NONE",
    "id": "SCFL",
    "log": "scfl00bra_20230901.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Imbituba - Porto",
@@ -2571,7 +2570,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SCIM",
    "log": "scim00bra_20220506.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Lages",
@@ -2586,7 +2585,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SCLA",
    "log": "scla00bra_20221219.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Aracaju-Sao Cristovao",
@@ -2601,7 +2600,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SEAJ",
    "log": "seaj00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Sao Jose Do Rio Preto",
@@ -2616,7 +2615,7 @@
    "antena": "TRM41249.00 NONE",
    "id": "SJRP",
    "log": "sjrp00bra_20240717.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Sao Jose Dos Campos",
@@ -2631,7 +2630,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "SJSP",
    "log": "sjsp00bra_20230707.log",
-   "dias_com_dados": 2
+   "dias_com_dados": 1
   },
   {
    "nome": "Santa Maria",
@@ -2646,7 +2645,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SMAR",
    "log": "smar00bra_20190430.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Aracatuba",
@@ -2661,7 +2660,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SPAR",
    "log": "spar00bra_20210628.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Botucatu",
@@ -2676,7 +2675,7 @@
    "antena": "SEPCHOKE_B3E6 SPKE",
    "id": "SPBO",
    "log": "spbo00bra_20220901.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "BraganãA Paulista",
@@ -2706,7 +2705,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "SPC1",
    "log": "spc100bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Campinas",
@@ -2736,7 +2735,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "SPDR",
    "log": "spdr00bra_20210616.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Fernandopolis",
@@ -2751,7 +2750,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SPFE",
    "log": "spfe00bra_20230530.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Franca",
@@ -2766,7 +2765,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SPFR",
    "log": "spfr00bra_20160107.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Jaboticabal",
@@ -2781,7 +2780,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SPJA",
    "log": "spja00bra_20170411.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Lins-Unilins",
@@ -2796,7 +2795,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SPLI",
    "log": "spli00bra_20210616.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ourinhos - Unesp",
@@ -2811,7 +2810,7 @@
    "antena": "TRM55971.00 NONE",
    "id": "SPOR",
    "log": "spor00bra_20180510.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Piracicaba",
@@ -2841,7 +2840,7 @@
    "antena": "LEIAR10 NONE",
    "id": "SPS1",
    "log": "sps100bra_20210628.log",
-   "dias_com_dados": 3
+   "dias_com_dados": 2
   },
   {
    "nome": "Sorocaba",
@@ -2871,7 +2870,7 @@
    "antena": "TRM57971.00 NONE",
    "id": "SPTU",
    "log": "sptu00bra_20200513.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Salvador Capitania",
@@ -2886,7 +2885,7 @@
    "antena": "TRM59800.00 NONE",
    "id": "SSA1",
    "log": "ssa100bra_20241122.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "San Vicente",
@@ -2916,7 +2915,7 @@
    "antena": "LEIAR10 NONE",
    "id": "TOGU",
    "log": "togu00bra_20231121.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Palmas",
@@ -2931,7 +2930,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "TOPL",
    "log": "topl00bra_20230809.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ubatuba_Maregrafo",
@@ -2946,7 +2945,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "UBA1",
    "log": "uba100bra_20211125.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Ubatuba",
@@ -3021,7 +3020,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "UFPR",
    "log": "ufpr00bra_20230608.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Uyar",
@@ -3036,7 +3035,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYAR",
    "log": "uyar00ury_20191112.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Uybu",
@@ -3051,7 +3050,7 @@
    "antena": "TPSCR.G5 TPSH",
    "id": "UYBU",
    "log": "uybu00ury_20210601.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Uyrb",
@@ -3066,7 +3065,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYRB",
    "log": "uyrb00ury_20230201.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Uyri",
@@ -3081,7 +3080,7 @@
    "antena": "LEIAR20 LEIM",
    "id": "UYRI",
    "log": "uyri00ury_20191112.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   },
   {
    "nome": "Varginha",
@@ -3111,7 +3110,7 @@
    "antena": "TRM115000.00 NONE",
    "id": "VICO",
    "log": "vico00bra_20230602.log",
-   "dias_com_dados": 4
+   "dias_com_dados": 3
   }
  ],
  "sem_site_log": [
